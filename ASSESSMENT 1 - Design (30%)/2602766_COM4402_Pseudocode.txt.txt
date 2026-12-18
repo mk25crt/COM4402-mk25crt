@@ -1,0 +1,180 @@
+STUDENT NUMBER: 2602766
+STUDENT NAME:   Masum Khatun
+MODULE CODE:    COM4402
+MODULE TITLE:   Programming
+ASSIGNMENT:     Quiz Program Pseudocode (15% of module grade)
+================================================================================
+
+*** IMPORTANT SUBMISSION INSTRUCTIONS ***
+
+SAVE THIS FILE AS: YOUR_STUDENTNUMBER_COM4402_Pseudocode.txt
+Example: 2533125_COM4402_Pseudocode.txt
+
+Submit ONLY to the PSEUDOCODE Moodle submission link (NOT flowchart link).
+
+Requirements Checklist - Tick when complete:
+[ ] Describes ALL 8 required components from assignment brief
+[ ] Uses proper indentation for program structure
+[ ] Written in plain English (no programming language syntax)
+[ ] Data structures explicitly named (LIST, TUPLE, etc.)
+[ ] File saved as .txt format (not Word/PDF)
+[ ] Correct filename format used
+
+*** PROGRAM FLOW DESCRIPTION ***
+
+1. INITIALISATION
+   - Create lists to store quiz questions, multiple choice options, and correct answers
+   - Set score variable to zero
+   - Set question counter to start position
+
+2. MAIN PROGRAM LOOP
+   - Continue until all questions have been presented
+
+3. QUESTION PRESENTATION
+   - Display current question to user
+   - Show all four multiple choice options (A, B, C, D)
+
+4. USER INPUT
+   - Accept student's answer choice from keyboard
+
+5. ANSWER VALIDATION
+   - Compare user's selection against stored correct answer
+   - Decision: is answer correct or incorrect?
+
+6. SCORING PROCESS
+   - If correct: increment score by 1
+   - Display feedback message (correct/incorrect)
+
+7. ITERATION
+   - Move to next question in sequence
+   - Return to step 3 until loop completes
+
+8. PROGRAM TERMINATION
+   - Display final score out of total questions
+   - Calculate and show percentage score
+   - End program
+
+*** PSEUDOCODE STARTS BELOW THIS LINE ***
+
+BEGIN
+
+    // 1. INITIALISATION
+
+    SET score TO 0
+    SET index TO 0
+    SET totalQuestions TO 5
+    SET answer TO an empty string
+    SET percentage TO 0.0
+
+    DECLARE questions AS a LIST of 5 strings
+    DECLARE options AS a LIST of 5 strings
+    DECLARE correctAnswers AS a LIST of 5 strings
+
+    SET questions[0] TO "What does CPU stand for?"
+    SET questions[1] TO "Which device is used to enter text?"
+    SET questions[2] TO "Which of these is an operating system?"
+    SET questions[3] TO "What does RAM stand for?"
+    SET questions[4] TO "Which is an example of a strong password?"
+
+    SET options[0] TO
+        "A. Central Processing Unit |
+         B. Computer Power Unit |
+         C. Central Program Utility |
+         D. Control Processing User"
+
+    SET options[1] TO
+        "A. Monitor |
+         B. Keyboard |
+         C. Printer |
+         D. Speaker"
+
+    SET options[2] TO
+        "A. Google Chrome |
+         B. Microsoft Word |
+         C. Linux |
+         D. HDMI"
+
+    SET options[3] TO
+        "A. Read Access Memory |
+         B. Remote Access Machine |
+         C. Rapid Application Memory |
+         D. Random Access Memory"
+
+    SET options[4] TO
+        "A. password123 |
+         B. T9#mQ2!zL7@p |
+         C. 123456 |
+         D. abc123"
+
+    SET correctAnswers[0] TO "A"
+    SET correctAnswers[1] TO "B"
+    SET correctAnswers[2] TO "C"
+    SET correctAnswers[3] TO "D"
+    SET correctAnswers[4] TO "B"
+
+    DISPLAY "Welcome to Holton College Digital Quiz!"
+
+    DISPLAY "Please answer each question using capital
+             letters A, B, C or D."
+
+
+    // 2. MAIN PROGRAM LOOP
+
+    WHILE index < totalQuestions DO
+
+
+        // 3. QUESTION PRESENTATION
+
+        DISPLAY "Question:"
+        DISPLAY questions[index]
+        DISPLAY options[index]
+
+
+        // 4. USER INPUT
+
+        DISPLAY "Enter your answer (A, B, C or D):"
+        INPUT answer
+
+
+        // 5. ANSWER VALIDATION
+
+        IF answer EQUALS correctAnswers[index] THEN
+
+
+            // 6. SCORING PROCESS
+
+            SET score TO score + 1
+            DISPLAY "Correct!"
+
+        ELSE
+
+            DISPLAY "Incorrect!"
+
+        END IF
+
+
+        // 7. ITERATION
+
+        SET index TO index + 1
+
+    END WHILE
+
+
+    // 8. PROGRAM TERMINATION
+
+    SET percentage TO (score * 100.0) / totalQuestions
+
+    DISPLAY "Quiz completed!"
+
+    DISPLAY "Your final score is:"
+    DISPLAY score
+
+    DISPLAY "Out of:"
+    DISPLAY totalQuestions
+
+    DISPLAY "Your percentage score is:"
+    DISPLAY percentage
+
+    DISPLAY "Thank you for completing the quiz!"
+
+END
